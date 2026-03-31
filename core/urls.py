@@ -1,7 +1,7 @@
 from django.urls import path
-from .views import news_list, news_detail
+from . import views
 
 urlpatterns = [
-    path('news/', news_list),
-    path('news/<int:id>/', news_detail),
+    path("api/news/", views.news_list, name="news-list"),
+    path("api/news/<int:id>/", views.news_detail, name="news-detail"),
 ]
